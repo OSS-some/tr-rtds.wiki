@@ -13,9 +13,9 @@ The further discussion with AI model has given me the idea to build the device e
 The hardware idea assumes the use of the one Raspberry Pi pico board (2040 purple clone called "ultimate") to emulate the one vintage eprom.
 I hope changing the project platform to the RP2350B board (WeAct design) in the nearest future will give me the possibility to emulate the vintage eprom and ... even the vintage ram device as HM62256 (?).
 
-Software implementation based on RP2350 state machines should react fast enough to provide acceptable time parameters, including so called access time less then 100 ns.
+Software implementation based on RP2350 PIO state machines should react fast enough to provide acceptable time parameters, including so called "access time" below 100 ns.
 
-The rtds abbreviation in the project title is a kind of vision or hope, what can this project became in the future ;).
+The rtds abbreviation in the project title is a kind of vision or hope, what this project can became in the future ;).
 
 #
 It is my first project placed on github and english is not my native language. So - any suggestions targeting the project it selves or my language mistakes are welcome :) ...
